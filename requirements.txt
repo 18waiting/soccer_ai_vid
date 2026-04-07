@@ -1,0 +1,14 @@
+ultralytics
+gdown
+numpy
+supervision
+torch
+typing
+scikit-learn
+tqdm
+transformers
+setuptools
+umap-learn
+sentencepiece
+protobuf
+
