@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 #  Soccer AI 🧠
 ## Demo
@@ -131,3 +132,7 @@ python main.py --source_video_path data/2e57b9_0.mp4 --target_video_path data/2e
 * https://github.com/roboflow/notebooks
 * https://blog.roboflow.com/camera-calibration-sports-computer-vision/* 
 * https://blog.roboflow.com/tracking-ball-sports-computer-vision/
+=======
+# soccer_ai_vid
+简短的落地实现与修改
+>>>>>>> 922ebcc7307e660285bfe2f1655b6fc12eedd740
